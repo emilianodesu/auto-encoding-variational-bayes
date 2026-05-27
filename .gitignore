@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Project artifacts
+runs/                       # TensorBoard logs
+checkpoints/                # Model checkpoints (best_run_*.pt)
+artifacts/                  # Per-run history JSON + metrics_table_6_5.json
+*.pt                        # Belt-and-suspenders for stray .pt files
+data/                       # MNIST raw downloads
+.cache/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Outputs / temporary
+*.log
+*.tmp
+build.log
